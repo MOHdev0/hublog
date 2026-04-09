@@ -1,0 +1,7 @@
+[1.5.1]
++ Added new employee role: Manager
+! Fixed bug with login system
+* Improved console logging colors
+
+[1.5.0]
++ Initial release
